@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Atividade 2 - Controle de Estoque</title>
+  <script>
+  class ControleDeEstoque {
+  #quantidade;
+
+  constructor() {
+    this.#quantidade = 0;
+  }
+
+  get quantidade() {
+    return this.#quantidade;
+  }
+
+  set quantidade(valor) {
+    if (valor >= 0) {
+      this.#quantidade = valor;
+    } else {
+      console.log("Não pode ser negativo!");
+    }
+  }
+}
+
+let estoque = new ControleDeEstoque();
+estoque.quantidade = 10;
+console.log(estoque.quantidade);
+
+estoque.quantidade = -5; // erro
+console.log(estoque.quantidade);
+  </script>
+</head>
+<body>
+</body>
+</html>
